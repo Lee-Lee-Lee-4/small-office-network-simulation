@@ -6,6 +6,9 @@ This project shows how to build and set up a Small Office Network using Cisco Pa
 
 The main focus is on setting up IP addressing, configuring the router and testing if the devices can connect properly. It’s a hands-on way to learn how a small office network operates at a level.
 
+(PS, this is still ongoing and i might change things a little)
+
+
 ## Objectives
 
 - Get an idea of what a Local Area Network really means.
