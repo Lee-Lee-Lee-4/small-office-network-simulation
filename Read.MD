@@ -8,6 +8,8 @@ The main focus is on setting up IP addressing, configuring the router and testin
 
 (PS, this is still ongoing and i might change things a little)
 
+(I haven't uploaded the file yet cs i have yet to finish and polish it a little)
+
 
 ## Objectives
 
